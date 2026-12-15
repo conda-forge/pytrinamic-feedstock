@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: pytrinamic
-  version: 0.2.26
+  version: "0.2.27"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://pypi.org/packages/source/${{ name[0] }}/${{ name }}/pytrinamic-${{ version }}.tar.gz
-  sha256: e7866971eb9e8dacd444378d3bb4f722ab1eb2001dfd3c47b26f1407fa79f8bb
+  sha256: 60763dc33cdedddaa0f5ccc2b0629b7a3efb88153eff5602b258635515b16e40
 
 build:
   number: 0
